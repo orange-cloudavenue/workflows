@@ -27,7 +27,7 @@ jobs:
           ref: ${{ inputs.ref }}
           repository: ${{ inputs.repository }}
       - name: Label PR based on size
-        uses: cbrgm/pr-size-labeler-action@6b70abfe1f75f6f35ca24731f6d25fb7251b6127
+        uses: cbrgm/pr-size-labeler-action@f5c8c510e089e72b67eb2bf04995ba45b546d7e4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           github_repository: ${{ github.repository }}
